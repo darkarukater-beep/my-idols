@@ -29,7 +29,7 @@
   "albums": []
 }
 ```
-ช่อง **ศิลปินคนที่ 3** ตอนนี้เป็นการ์ด `todo-artist` (มี `"todo": true`) — แก้ `id`, `name`, `group`, `theme` แล้วลบ `"todo": true` และ `todoNote` ออก
+ศิลปินตอนนี้มี JENNIE, Jang Wonyoung (IVE) และ NATTY (KISS OF LIFE) — เพิ่มคนใหม่ได้ตามรูปแบบด้านบน
 
 ## เพิ่มอัลบั้ม
 ใน `albums` ของศิลปิน:
