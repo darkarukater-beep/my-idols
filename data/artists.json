@@ -1,0 +1,1478 @@
+{
+ "meta": {
+  "generated": "2026-12-08",
+  "source": "iTunes Search/Lookup API (country=us) + Spotify oEmbed",
+  "note": "ข้อมูลที่ยืนยันไม่ได้ให้ใส่ TODO หรือ null ห้ามเดา"
+ },
+ "importantDates": [],
+ "groups": [
+  {
+   "id": "ive",
+   "name": "IVE",
+   "label": "IVE",
+   "albums": [
+    {
+     "id": "6823675363",
+     "title": "Looks Can Kill - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/f3/af/8df3af22-a151-7450-254f-83f9078d9b9c/885288844306.jpg/600x600bb.jpg",
+     "release": "2026-10-26",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/looks-can-kill-ep/6823675363",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Looks Can Kill",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Mirror Mirror",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "SNAKESKIN",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "CRUMBS",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "Girls Girls Girls",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "Glow Motion",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "6822369065",
+     "title": "Looks Can Kill - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/2f/77/012f77a7-f38e-6799-5e8b-16d0756df44d/885288585919.jpg/600x600bb.jpg",
+     "release": "2026-10-19",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/looks-can-kill-single/6822369065",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Looks Can Kill",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "6768866474",
+     "title": "LUCID DREAM - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/ae/02/e4ae02a1-cbf8-217b-fbba-315d6f9d2db5/4547366823929.jpg/600x600bb.jpg",
+     "release": "2026-05-27",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/lucid-dream-ep/6768866474",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "LUCID DREAM",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Fashion",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "JIGSAW",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "REBEL HEART -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "ATTITUDE -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "Thank U -Japanese version-",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1887487297",
+     "title": "Fashion - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/d6/ed/bbd6ed0d-c299-3da7-ca71-c3e68c1fe2e2/4547366814187.jpg/600x600bb.jpg",
+     "release": "2026-04-03",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/fashion-single/1887487297",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Fashion",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1873882195",
+     "title": "REVIVE+",
+     "type": "Album",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/54/fd/9d54fd06-fc19-c30c-c9ec-3fcc20eab4a3/199806315972.jpg/600x600bb.jpg",
+     "release": "2026-02-23",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/revive/1873882195",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "BLACKHOLE",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "BANG BANG",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Hush",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Stuck In Your Head",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "Fireworks",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "HOT COFFEE",
+       "spotify": null
+      },
+      {
+       "no": 7,
+       "title": "8 (JANGWONYOUNG Solo)",
+       "spotify": null
+      },
+      {
+       "no": 8,
+       "title": "Odd (GAEUL Solo)",
+       "spotify": null
+      },
+      {
+       "no": 9,
+       "title": "Super ICY (LEESEO Solo)",
+       "spotify": null
+      },
+      {
+       "no": 10,
+       "title": "Unreal (LIZ Solo)",
+       "spotify": null
+      },
+      {
+       "no": 11,
+       "title": "In Your Heart (REI Solo)",
+       "spotify": null
+      },
+      {
+       "no": 12,
+       "title": "Force (ANYUJIN Solo)",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1872627662",
+     "title": "BANG BANG - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/8b/c2/cd8bc294-4ff3-d952-1bc1-4fb03ed9c4bc/199806248171.jpg/600x600bb.jpg",
+     "release": "2026-02-09",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/bang-bang-single/1872627662",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "BANG BANG",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1831903462",
+     "title": "IVE SECRET - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/12/6f/67126f11-d708-33be-7052-d54b2bff3168/199538397024.jpg/600x600bb.jpg",
+     "release": "2025-08-25",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/ive-secret-ep/1831903462",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "XOXZ",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Wild Bird",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Dear, My Feelings",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "GOTCHA (Baddest Eros)",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "♥beats",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "Midnight Kiss",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1824398909",
+     "title": "Be Alright - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/c6/2f/65c62ff7-e413-ca25-bce4-fb7931bfbf77/4547366760170.jpg/600x600bb.jpg",
+     "release": "2025-07-30",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/be-alright-ep/1824398909",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Be Alright",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "DARE ME",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Accendio -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Blue Heart -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "WOW -Japanese version-",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1807245048",
+     "title": "DARE ME - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/73/2b/47732b0e-1490-5ffb-c6b1-ad1e32ef7297/4547366745368.jpg/600x600bb.jpg",
+     "release": "2025-04-21",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/dare-me-single/1807245048",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "DARE ME",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1789740675",
+     "title": "IVE EMPATHY - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/b1/ca/b5b1cab8-4a78-cd58-eb6d-87945e20d84c/199066115046.jpg/600x600bb.jpg",
+     "release": "2025-02-03",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/ive-empathy-ep/1789740675",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "REBEL HEART",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "FLU",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "You Wanna Cry",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Thank U",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "ATTITUDE",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "TKO",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1786710182",
+     "title": "REBEL HEART - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/c5/38/26c5381f-2dcb-cc8f-c161-60009a3c4d97/199066086087.jpg/600x600bb.jpg",
+     "release": "2025-01-13",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/rebel-heart-single/1786710182",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "REBEL HEART",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1776623956",
+     "title": "Supernova Love - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/f4/e6/e9f4e659-5321-9c7e-cd60-02067199d4d9/24UM1IM21583.rgb.jpg/600x600bb.jpg",
+     "release": "2024-11-08",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/supernova-love-single/1776623956",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Supernova Love",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Supernova Love (Extended Mix)",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1771372465",
+     "title": "Will -Korean ver.- - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/51/d8/0f51d890-2f09-6f79-a36b-b96ede997417/4547366712223.jpg/600x600bb.jpg",
+     "release": "2024-10-15",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/will-korean-ver-single/1771372465",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Will -Korean version-",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1763022300",
+     "title": "ALIVE - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/9d/31/7b9d31da-dc48-5a97-f9a5-42445ee035b6/4547366700602.jpg/600x600bb.jpg",
+     "release": "2024-08-28",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/alive-ep/1763022300",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "CRUSH",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Will",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "I AM -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Off The Record -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "Baddie -Japanese version-",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1759319680",
+     "title": "CRUSH - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/34/56/f3345659-3e88-436a-f224-f61c3f940968/4547366698190.jpg/600x600bb.jpg",
+     "release": "2024-08-07",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/crush-single/1759319680",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "CRUSH",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1753673713",
+     "title": "SUMMER FESTA - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/55/de/0455de78-74cc-6a1d-6570-8761dc5a353e/cover_KM0020049_1.jpg/600x600bb.jpg",
+     "release": "2024-06-28",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/summer-festa-single/1753673713",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "SUMMER FESTA",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1741070979",
+     "title": "IVE SWITCH - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/6d/b4/336db418-00ea-9570-1aa5-2541c07e582e/198391557965.jpg/600x600bb.jpg",
+     "release": "2024-04-29",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/ive-switch-ep/1741070979",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "HEYA",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Accendio",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Blue Heart",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Ice Queen",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "WOW",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "RESET",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1738429597",
+     "title": "Will - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/bb/4f/b4bb4f9e-8c11-79ab-2f86-f620d91228e6/4547366677737.jpg/600x600bb.jpg",
+     "release": "2024-04-12",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/will-single/1738429597",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Will",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1724240361",
+     "title": "All Night - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/dd/68/3add687c-4d1f-fc9c-523b-436b6e0414df/196871737845.jpg/600x600bb.jpg",
+     "release": "2024-01-19",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/all-night-single/1724240361",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "All Night",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1709569466",
+     "title": "I'VE MINE - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2e/a2/87/2ea2870f-9700-bb4e-df68-abd2acfb5fb9/197189809583.jpg/600x600bb.jpg",
+     "release": "2023-10-13",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/ive-mine-ep/1709569466",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Off The Record",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Baddie",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Either Way",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Holy Moly",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "OTT",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "Payback",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1709570212",
+     "title": "Off The Record - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6c/2e/be/6c2ebe9c-5107-e055-9e93-05a45d0a703b/197189827297.jpg/600x600bb.jpg",
+     "release": "2023-10-06",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/off-the-record-single/1709570212",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Off The Record",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1708301471",
+     "title": "Either Way - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/a7/18/62a71807-d62d-9924-42d4-fe64ba8b1dca/197189802164.jpg/600x600bb.jpg",
+     "release": "2023-09-25",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/either-way-single/1708301471",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Either Way",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1697073400",
+     "title": "I WANT - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/09/80/e90980f1-de81-6b00-4784-22a724cb6a27/cover_KM0017857_1.jpg/600x600bb.jpg",
+     "release": "2023-07-13",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/i-want-single/1697073400",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "I WANT",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1685789440",
+     "title": "WAVE - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/49/4e/4c/494e4cc9-7a4b-e188-1f29-fcd4c0d1db29/4547366622553.jpg/600x600bb.jpg",
+     "release": "2023-05-31",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/wave-ep/1685789440",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "WAVE",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Classic",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "After LIKE (Japanese version)",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "LOVE DIVE (Japanese version)",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "Take It (Japanese version)",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1680047093",
+     "title": "I've IVE",
+     "type": "Album",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/23/b7/3a23b7f4-0b43-df9d-b7e4-14f992443324/197188335663.jpg/600x600bb.jpg",
+     "release": "2023-04-10",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/ive-ive/1680047093",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Blue Blood",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "I AM",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Kitsch",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Lips",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "Heroine",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "Mine",
+       "spotify": null
+      },
+      {
+       "no": 7,
+       "title": "Hypnosis",
+       "spotify": null
+      },
+      {
+       "no": 8,
+       "title": "NOT YOUR GIRL",
+       "spotify": null
+      },
+      {
+       "no": 9,
+       "title": "Next Page",
+       "spotify": null
+      },
+      {
+       "no": 10,
+       "title": "Cherish",
+       "spotify": null
+      },
+      {
+       "no": 11,
+       "title": "Shine With Me",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1677260537",
+     "title": "Kitsch - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/76/fd/6476fd99-c90f-93a3-3c80-bc8dd3652920/197188357023.jpg/600x600bb.jpg",
+     "release": "2023-03-27",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/kitsch-single/1677260537",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Kitsch",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1661336207",
+     "title": "LOVE DIVE -Japanese ver.- - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e1/9d/ab/e19dabd2-e416-933d-18ed-e17d6419ee28/4547366604245.jpg/600x600bb.jpg",
+     "release": "2023-01-16",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/love-dive-japanese-ver-single/1661336207",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "LOVE DIVE -Japanese version-",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1649467561",
+     "title": "ELEVEN -Japanese ver.- - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/d7/18/b7d7185f-7b15-65db-9919-5282462f9863/4547366589269.jpg/600x600bb.jpg",
+     "release": "2022-10-19",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/eleven-japanese-ver-single/1649467561",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "ELEVEN -Japanese version-",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Queen of Hearts",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1639416895",
+     "title": "After LIKE - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/01/f5/0a/01f50af1-89da-cb51-a809-c613600451e9/196925429900.jpg/600x600bb.jpg",
+     "release": "2022-08-22",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/after-like-single/1639416895",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "After LIKE",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "My Satisfaction",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1616804151",
+     "title": "LOVE DIVE - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/67/f8/16/67f8164a-bfc2-f29b-e241-800426a968ef/cover_KM0015013_1.jpg/600x600bb.jpg",
+     "release": "2022-04-05",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/love-dive-single/1616804151",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "LOVE DIVE",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "ROYAL",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    },
+    {
+     "id": "1597404250",
+     "title": "ELEVEN - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/63/4a/d3634a37-8dd2-8fc6-d138-895b3d237611/IVE_OnlineCover_fix.jpg/600x600bb.jpg",
+     "release": "2021-12-01",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/eleven-single/1597404250",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "ELEVEN",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Take It",
+       "spotify": null
+      }
+     ],
+     "label": "IVE"
+    }
+   ],
+   "spotifyArtist": "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+  }
+ ],
+ "artists": [
+  {
+   "id": "jennie",
+   "name": "JENNIE",
+   "group": "BLACKPINK / ODDATELIER (solo)",
+   "theme": "#e11d48",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743feb82fe1bb947a2aa65f6b8",
+   "spotifyArtist": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M",
+   "spotifyMatch": [
+    "JENNIE"
+   ],
+   "groups": [],
+   "favoriteSong": {
+    "title": "ZEN",
+    "albumId": "1795979743",
+    "trackNo": 9
+   },
+   "albums": [
+    {
+     "id": "6836484469",
+     "title": "Power Trip (from GTAVI: The Album) - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/55/b9/3e55b982-7b5c-ccd3-032e-5f4167e9dd02/075679544957.jpg/600x600bb.jpg",
+     "release": "2026-11-19",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/power-trip-from-gtavi-the-album-single/6836484469",
+     "tracks": []
+    },
+    {
+     "id": "6831709118",
+     "title": "Someone to Hold (from the Netflix Film \"Steps\") - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/cb/23/5bcb239d-fc6f-ec1f-debe-636f9c1a02cc/810236330488.jpg/600x600bb.jpg",
+     "release": "2026-11-06",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/someone-to-hold-from-the-netflix-film-steps-single/6831709118",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Someone to Hold (from the Netflix Film \"Steps\")",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "6804046952",
+     "title": "Fallen Angel - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/b0/ed/27b0edf5-ec5e-fb16-0193-298a679e7a50/196874698273.jpg/600x600bb.jpg",
+     "release": "2026-08-28",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/fallen-angel-ep/6804046952",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "FALLEN ANGEL",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "HEAVEN",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Less than a Lover",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "6793277024",
+     "title": "Less than a Lover - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/ac/90/8dac9090-2a14-20d9-ed97-6a35ad299beb/196874620281.jpg/600x600bb.jpg",
+     "release": "2026-07-24",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/less-than-a-lover-single/6793277024",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Less than a Lover",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "6768426716",
+     "title": "Dracula (Boys Noize Disko Version) - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/1a/4f/281a4fad-57bc-f04a-afa9-5b2f43eea9c7/196874386101.jpg/600x600bb.jpg",
+     "release": "2026-05-12",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/dracula-boys-noize-disko-version-single/6768426716",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Dracula (Boys Noize Disko Version)",
+       "spotify": null
+      }
+     ],
+     "label": "ร่วมงาน",
+     "note": "Tame Impala, Boys Noize & JENNIE"
+    },
+    {
+     "id": "1882164463",
+     "title": "Ruby (The Complete Collection)",
+     "type": "Album",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/46/70/2c4670ca-38cb-300c-a08d-d101d43b1bd7/196874174838.jpg/600x600bb.jpg",
+     "release": "2026-03-06",
+     "spotify": "https://open.spotify.com/album/4LOrSSPct7B6yCzW1IltRd",
+     "appleMusic": "https://music.apple.com/us/album/ruby-the-complete-collection/1882164463",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "like JENNIE (Extended Remix)",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "like JENNIE (EDM Remix)",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Handlebars (Just JENNIE)",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "ExtraL (Just JENNIE)",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "Love Hangover (Just JENNIE)",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "Damn Right (Just JENNIE)",
+       "spotify": null
+      },
+      {
+       "no": 7,
+       "title": "Intro : JANE with FKJ",
+       "spotify": null
+      },
+      {
+       "no": 8,
+       "title": "like JENNIE",
+       "spotify": null
+      },
+      {
+       "no": 9,
+       "title": "start a war",
+       "spotify": null
+      },
+      {
+       "no": 10,
+       "title": "Handlebars",
+       "spotify": null
+      },
+      {
+       "no": 11,
+       "title": "with the IE (way up)",
+       "spotify": null
+      },
+      {
+       "no": 12,
+       "title": "ExtraL",
+       "spotify": null
+      },
+      {
+       "no": 13,
+       "title": "Mantra",
+       "spotify": null
+      },
+      {
+       "no": 14,
+       "title": "Love Hangover",
+       "spotify": null
+      },
+      {
+       "no": 15,
+       "title": "ZEN",
+       "spotify": null
+      },
+      {
+       "no": 16,
+       "title": "Damn Right",
+       "spotify": null
+      },
+      {
+       "no": 17,
+       "title": "F.T.S.",
+       "spotify": null
+      },
+      {
+       "no": 18,
+       "title": "Filter",
+       "spotify": null
+      },
+      {
+       "no": 19,
+       "title": "Seoul City",
+       "spotify": null
+      },
+      {
+       "no": 20,
+       "title": "Starlight",
+       "spotify": null
+      },
+      {
+       "no": 21,
+       "title": "twin",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1874125260",
+     "title": "Dracula (with JENNIE) - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/3f/26/af3f2607-c541-a340-b028-7210634cf47b/196874054246.jpg/600x600bb.jpg",
+     "release": "2026-02-06",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/dracula-with-jennie-single/1874125260",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Dracula (with JENNIE)",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Dracula",
+       "spotify": null
+      }
+     ],
+     "label": "ร่วมงาน",
+     "note": "Tame Impala"
+    },
+    {
+     "id": "1807417705",
+     "title": "like JENNIE - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/20/44/b92044ff-9ea3-a325-944d-bb3ba2fecbbd/196872996371.jpg/600x600bb.jpg",
+     "release": "2025-04-11",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/like-jennie-single/1807417705",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "like JENNIE",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "like JENNIE (Peggy Gou Remix)",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1795979743",
+     "title": "Ruby",
+     "type": "Album",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/13/67/ec13677e-f7b4-acc2-b59b-ea8533b1a374/196872890983.jpg/600x600bb.jpg",
+     "release": "2025-03-07",
+     "spotify": "https://open.spotify.com/album/1vWMw6pu3err6qqZzI3RhH",
+     "appleMusic": "https://music.apple.com/us/album/ruby/1795979743",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Intro : JANE with FKJ",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "like JENNIE",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "start a war",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "Handlebars",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "with the IE (way up)",
+       "spotify": null
+      },
+      {
+       "no": 6,
+       "title": "ExtraL",
+       "spotify": null
+      },
+      {
+       "no": 7,
+       "title": "Mantra",
+       "spotify": null
+      },
+      {
+       "no": 8,
+       "title": "Love Hangover",
+       "spotify": null
+      },
+      {
+       "no": 9,
+       "title": "ZEN",
+       "spotify": null
+      },
+      {
+       "no": 10,
+       "title": "Damn Right",
+       "spotify": null
+      },
+      {
+       "no": 11,
+       "title": "F.T.S.",
+       "spotify": null
+      },
+      {
+       "no": 12,
+       "title": "Filter",
+       "spotify": null
+      },
+      {
+       "no": 13,
+       "title": "Seoul City",
+       "spotify": null
+      },
+      {
+       "no": 14,
+       "title": "Starlight",
+       "spotify": null
+      },
+      {
+       "no": 15,
+       "title": "twin",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1800046606",
+     "title": "Handlebars - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/40/7c/54407cb0-e3b1-6de0-3907-2070047a1761/196872941869.jpg/600x600bb.jpg",
+     "release": "2025-03-06",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/handlebars-single/1800046606",
+     "tracks": []
+    },
+    {
+     "id": "1800046703",
+     "title": "Damn Right - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/5d/56/365d5674-1bc8-08d7-0a2c-670ad63d2af8/196872941883.jpg/600x600bb.jpg",
+     "release": "2025-03-06",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/damn-right-single/1800046703",
+     "tracks": []
+    },
+    {
+     "id": "1797383523",
+     "title": "ExtraL - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/d7/15/a1d715f8-11c4-121a-5577-18e6a8c6023d/196872912623.jpg/600x600bb.jpg",
+     "release": "2025-02-21",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/extral-single/1797383523",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "ExtraL",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1792952246",
+     "title": "Love Hangover - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/86/34/f086349c-d4d6-2dc6-d579-90f59e3baa04/196872832716.jpg/600x600bb.jpg",
+     "release": "2025-01-31",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/love-hangover-single/1792952246",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Love Hangover",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1772759357",
+     "title": "Mantra - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/9a/4c/5d9a4c5f-1c34-1265-0fa5-860dc8f0e802/196872495263.jpg/600x600bb.jpg",
+     "release": "2024-10-11",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/mantra-single/1772759357",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Mantra",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1742019065",
+     "title": "SPOT! (feat. JENNIE) - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/2c/9c/2e2c9cb1-7352-867a-013c-9c885a9f7f4e/196922944741_Cover.jpg/600x600bb.jpg",
+     "release": "2024-04-26",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/spot-feat-jennie-single/1742019065",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "SPOT! (feat. JENNIE)",
+       "spotify": null
+      }
+     ],
+     "label": "ร่วมงาน",
+     "note": "ZICO"
+    },
+    {
+     "id": "1720045950",
+     "title": "One of the Girls - EP",
+     "type": "EP",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/75/7c/2a757c4d-659e-dd5d-bcce-16800fa6b031/23UM1IM62083.rgb.jpg/600x600bb.jpg",
+     "release": "2023-12-08",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/one-of-the-girls-ep/1720045950",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "One Of The Girls",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "One Of The Girls (Sped Up)",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "One Of The Girls (Slowed)",
+       "spotify": null
+      },
+      {
+       "no": 4,
+       "title": "One Of The Girls (Instrumental)",
+       "spotify": null
+      },
+      {
+       "no": 5,
+       "title": "One Of The Girls (A Cappella)",
+       "spotify": null
+      }
+     ],
+     "label": "ร่วมงาน",
+     "note": "The Weeknd, JENNIE & Lily Rose Depp"
+    },
+    {
+     "id": "1710020667",
+     "title": "JENNIE Special Single [You & Me] - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2e/2a/4c/2e2a4c59-62ac-25a3-9d91-5e680b4ba806/23UM1IM15529.rgb.jpg/600x600bb.jpg",
+     "release": "2023-10-06",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/jennie-special-single-you-me-single/1710020667",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "You & Me",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "You & Me (Coachella ver.)",
+       "spotify": null
+      }
+     ]
+    },
+    {
+     "id": "1693891133",
+     "title": "The Idol Episode 4 (Music from the HBO Original Series) - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/28/e7/db28e7c3-f53a-76c8-eaa4-d92a22e4f160/23UMGIM72115.rgb.jpg/600x600bb.jpg",
+     "release": "2023-06-23",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/the-idol-episode-4-music-from-the-hbo-original-series-single/1693891133",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "One Of The Girls",
+       "spotify": null
+      },
+      {
+       "no": 2,
+       "title": "Jealous Guy",
+       "spotify": null
+      },
+      {
+       "no": 3,
+       "title": "Fill The Void",
+       "spotify": null
+      }
+     ],
+     "label": "ร่วมงาน",
+     "note": "The Weeknd, JENNIE & Lily Rose Depp"
+    },
+    {
+     "id": "1441819348",
+     "title": "SOLO - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8c/5e/2b/8c5e2bd9-38a8-5bc2-9a87-9bcd4011c2a7/00191222003792.rgb.jpg/600x600bb.jpg",
+     "release": "2018-11-12",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/solo-single/1441819348",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "SOLO",
+       "spotify": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wonyoung",
+   "name": "Jang Wonyoung",
+   "group": "IVE",
+   "theme": "#ec4899",
+   "image": null,
+   "spotifyArtist": null,
+   "spotifyMatch": [
+    "IVE",
+    "Jang Wonyoung",
+    "장원영"
+   ],
+   "groups": [
+    "ive"
+   ],
+   "favoriteSong": null,
+   "albums": [
+    {
+     "id": "1631507000",
+     "title": "Blue & Black - Single",
+     "type": "Single",
+     "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/fe/1a/2efe1a57-b1a8-77b5-4435-d40792589ced/cover_KM0015627_1.jpg/600x600bb.jpg",
+     "release": "2022-06-28",
+     "spotify": null,
+     "appleMusic": "https://music.apple.com/us/album/blue-black-single/1631507000",
+     "tracks": [
+      {
+       "no": 1,
+       "title": "Blue & Black",
+       "spotify": null
+      }
+     ],
+     "label": "ร่วมศิลปิน",
+     "note": "Hyo Jung, ARIN, Jang Wonyoung, LEESEO, SERIM & JUNGMO"
+    }
+   ]
+  },
+  {
+   "id": "todo-artist",
+   "name": "TODO: ศิลปินคนที่ 3",
+   "group": "TODO",
+   "theme": "#64748b",
+   "todo": true,
+   "todoNote": "Mill พิมพ์ว่า \"นัทนี้\" ยังไม่ยืนยันว่าเป็นใคร ห้ามเดา — แก้ name/group/theme แล้วเพิ่ม albums ใน data/artists.json (ดู README)",
+   "image": null,
+   "spotifyArtist": null,
+   "spotifyMatch": [],
+   "groups": [],
+   "favoriteSong": null,
+   "albums": []
+  }
+ ]
+}
