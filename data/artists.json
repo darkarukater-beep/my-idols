@@ -1970,7 +1970,7 @@
    "name": "Jang Wonyoung",
    "group": "IVE",
    "theme": "#ec4899",
-   "image": null,
+   "image": "img/avatars/wonyoung.jpg",
    "spotifyArtist": null,
    "spotifyMatch": [
     "IVE",
@@ -2007,7 +2007,7 @@
    "name": "NATTY",
    "group": "KISS OF LIFE",
    "theme": "#c9a227",
-   "image": null,
+   "image": "img/avatars/natty.jpg",
    "spotifyArtist": "https://open.spotify.com/artist/4s8F1LKiyDPt0NacvMI7rx",
    "spotifyMatch": [
     "NATTY (KISS OF LIFE)",
