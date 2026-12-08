@@ -34,6 +34,7 @@ async function load() {
   ARTISTS.forEach(a => a.all.forEach(al => { (ALBUMS[al.id] ||= { album: al, artists: [] }).artists.push(a.id); }));
 }
 const artist = id => ARTISTS.find(a => a.id === id);
+const artistImg = a => (window.MyFeatures ? MyFeatures.artistImg(a) : a?.image) || null;
 function songsOf(a) {
   const m = new Map();
   [...a.all].sort((x, y) => (x.release || '').localeCompare(y.release || '')).forEach(al => (al.tracks || []).forEach(t => {
@@ -64,11 +65,13 @@ function albumCard(al, aid) {
 function setAccent(c) { document.documentElement.style.setProperty('--accent', c || '#e11d48'); document.querySelector('meta[name=theme-color]').content = getComputedStyle(document.documentElement).getPropertyValue('--bg') || '#111'; }
 
 /* ---------- เมนู ---------- */
-const NAV = [['#/', 'หน้าแรก', I.home], ['#/search', 'ค้นหา', I.search], ['#/favorites', 'ที่ชอบ', I.heart], ['#/settings', 'ตั้งค่า', I.cog]];
+const NAV = [['#/', 'หน้าแรก', I.home], ['#/moments', 'โมเมนต์', FI.moments], ['#/clips', 'คลิป', FI.clips], ['#/music', 'เพลงของฉัน', FI.music], ['#/settings', 'ตั้งค่า', I.cog]];
+const NAV_SIDE_EXTRA = [['#/search', 'ค้นหา', I.search], ['#/favorites', 'ที่ชอบ', I.heart]];
 function renderNav(route) {
   const on = h => (h === '#/' ? route === '' || route.startsWith('artist') : route.startsWith(h.slice(2)));
   $('#tabs').innerHTML = NAV.map(([h, t, i]) => `<a href="${h}" class="${on(h) ? 'on' : ''}">${i}<span>${t}</span></a>`).join('');
   $('#side').innerHTML = `<div class="logo">My Idols</div>` + NAV.map(([h, t, i]) => `<a href="${h}" class="${on(h) ? 'on' : ''}">${i}${t}</a>`).join('') +
+    `<div class="sec">เพิ่มเติม</div>` + NAV_SIDE_EXTRA.map(([h, t, i]) => `<a href="${h}" class="${route.startsWith(h.slice(2)) ? 'on' : ''}">${i}${t}</a>`).join('') +
     `<div class="sec">ศิลปิน</div>` + ARTISTS.map(a => `<a href="#/artist/${a.id}/albums" class="${route.startsWith('artist/' + a.id) ? 'on' : ''}"><span class="dot" style="--c:${esc(accentOf(a))}"></span>${esc(a.todo ? 'TODO (ศิลปินที่ 3)' : a.name)}</a>`).join('');
 }
 const topbar = title => `<div class="topbar"><h1>${title}</h1><div style="display:flex;gap:8px">
@@ -90,7 +93,7 @@ function viewHome() {
     const fs = a.favoriteSong;
     if (fs) { fav = `<div class="fav-line">♥ เพลงโปรด: <b>${esc(fs.title)}</b> · ${esc((a.all.find(x => x.id === fs.albumId)?.title || '').replace(/ - (Single|EP)$/, ''))}</div>`; }
     else { const mine = songsOf(a).find(s => f.has(s.key)); fav = `<div class="fav-line">${mine ? `♥ เพลงโปรด: <b>${esc(mine.title)}</b>` : 'ยังไม่ได้เลือกเพลงโปรด (กดหัวใจในหน้าเพลง)'}</div>`; }
-    return `<a class="card artist-card" href="#/artist/${a.id}/albums" style="--c:${c}">${pic(a.image, c, 'round', a.name[0], 'width:64px;height:64px')}<div class="meta"><div class="nm">${esc(a.name)}</div><div class="small mute">${esc(a.group || '')} · ${a.all.length} อัลบั้ม</div>${fav}</div></a>`;
+    return `<a class="card artist-card" href="#/artist/${a.id}/albums" style="--c:${c}">${pic(artistImg(a), c, 'round', a.name[0], 'width:64px;height:64px')}<div class="meta"><div class="nm">${esc(a.name)}</div><div class="small mute">${esc(a.group || '')} · ${a.all.length} อัลบั้ม</div>${fav}</div></a>`;
   }).join('');
   let cd;
   if (nd) {
@@ -98,6 +101,7 @@ function viewHome() {
     cd = `<div class="countdown"><div class="days">${days}</div><div><div style="font-weight:600">วัน ถึง ${esc(nd.title)}</div><div class="small mute">${fmtDate(nd.date)}${nd.artistId ? ' · ' + esc(artist(nd.artistId)?.name || '') : ''}</div></div></div>`;
   } else cd = `<div class="empty">ยังไม่มีวันสำคัญ — เพิ่มใน <code>importantDates</code> ของ data/artists.json (เช่น วันเกิด คอนเสิร์ต วันปล่อยเพลง)</div>`;
   return topbar('My Idols') + `<h2 style="margin-top:6px">ศิลปินของฉัน</h2><div class="grid home-grid">${cards}</div><h2>วันสำคัญถัดไป</h2>${cd}
+  <div class="chips quick"><a class="chip" href="#/search">${I.search} ค้นหา</a><a class="chip" href="#/favorites">${I.heart} ที่ชอบ</a><a class="chip" href="#/moments">${FI.moments} โมเมนต์</a><a class="chip" href="#/clips">${FI.clips} คลิป</a><a class="chip" href="#/music">${FI.music} เพลงของฉัน</a></div>
   <p class="small mute" style="margin-top:22px">ข้อมูลจาก ${esc(D.meta.source)} · อัปเดต ${esc(D.meta.generated)} · แอพนี้ใช้ส่วนตัวเท่านั้น</p>`;
 }
 function viewArtist(id, tab, aid) {
@@ -105,14 +109,15 @@ function viewArtist(id, tab, aid) {
   if (!a) return `<div class="empty">ไม่พบศิลปิน</div>`;
   setAccent(accentOf(a));
   const c = accentOf(a);
-  const profile = `<div class="profile">${pic(a.image, c, 'round', a.name[0], 'width:84px;height:84px')}<div><h1>${esc(a.todo ? 'TODO' : a.name)}</h1><div class="small mute">${esc(a.group || '')}</div>${a.todo ? '<span class="badge todo-b">รอข้อมูล</span>' : `<div class="small mute">${a.all.length} อัลบั้ม · ${songsOf(a).length} เพลง</div>`}</div></div>`;
+  const profile = `<div class="profile">${pic(artistImg(a), c, 'round', a.name[0], 'width:84px;height:84px')}<div><h1>${esc(a.todo ? 'TODO' : a.name)}</h1><div class="small mute">${esc(a.group || '')}</div>${a.todo ? '<span class="badge todo-b">รอข้อมูล</span>' : `<div class="small mute">${a.all.length} อัลบั้ม · ${songsOf(a).length} เพลง</div>`}</div></div>`;
   if (a.todo) return topbar('') + `<div class="artist-layout">${profile}<div class="card todo" style="padding:18px"><b>ช่องศิลปินคนที่ 3 ยังว่าง</b><p class="mute" style="margin-top:8px">${esc(a.todoNote || '')}</p></div></div>`;
   let body;
   if (aid) body = viewAlbum(a, aid);
   else if (tab === 'songs') body = viewSongs(a);
   else if (tab === 'timeline') body = viewTimeline(a);
+  else if (tab === 'photos') body = window.MyFeatures ? MyFeatures.viewGallery(a) : '';
   else body = viewAlbums(a);
-  const tabs = ['albums|อัลบั้ม', 'songs|เพลง', 'timeline|ไทม์ไลน์'].map(x => { const [k, t] = x.split('|'); return `<a href="#/artist/${id}/${k}" class="${!aid && (tab || 'albums') === k ? 'on' : ''}">${t}</a>`; }).join('');
+  const tabs = ['albums|อัลบั้ม', 'songs|เพลง', 'timeline|ไทม์ไลน์', 'photos|รูป'].map(x => { const [k, t] = x.split('|'); return `<a href="#/artist/${id}/${k}" class="${!aid && (tab || 'albums') === k ? 'on' : ''}">${t}</a>`; }).join('');
   return topbar('') + `<div class="artist-layout">${profile}<div><div class="subtabs">${tabs}</div>${body}</div></div>`;
 }
 function spotifyArtistUrl(a) { return a.spotifyArtist || a.grp.find(g => g.spotifyArtist)?.spotifyArtist; }
@@ -218,6 +223,7 @@ function viewSettings() {
   return topbar('ตั้งค่า') + `<div class="list"><div class="row"><div><b>โหมดดิสครีต</b><div class="small mute">ซ่อนรูปและปกทั้งหมด แสดงเป็นบล็อกสี (ซ่อนเครื่องเล่น Spotify ด้วย)</div></div><button class="switch ${LS.get('discreet', false) ? 'on' : ''}" data-act="discreet" aria-label="สลับโหมดดิสครีต"></button></div>
   <div class="row"><div><b>ธีม</b><div class="small mute">${LS.get('theme', 'dark') === 'dark' ? 'มืด' : 'สว่าง'}</div></div><button class="switch ${LS.get('theme', 'dark') === 'light' ? 'on' : ''}" data-act="theme" aria-label="สลับธีม"></button></div></div>
   <h2>Spotify</h2>${err ? `<div class="note">${esc(err)}</div>` : ''}${spBlock}
+  ${window.MyFeatures ? MyFeatures.settingsBlock() : ''}
   <h2>เกี่ยวกับ</h2><p class="small mute">My Idols v1 · ใช้ส่วนตัว ไม่ได้เผยแพร่หรือขาย · รูปปกโหลดจาก Apple/Spotify ตรงๆ ไม่ได้เก็บไว้ในแอพ</p>`;
 }
 
@@ -230,10 +236,15 @@ function render() {
   else if (p[0] === 'favorites') html = viewFavorites();
   else if (p[0] === 'search') html = viewSearch();
   else if (p[0] === 'settings') html = viewSettings();
+  else if (p[0] === 'moments' && window.MyFeatures) html = MyFeatures.viewMoments();
+  else if (p[0] === 'clips' && window.MyFeatures) html = MyFeatures.viewClips();
+  else if (p[0] === 'music' && window.MyFeatures) html = MyFeatures.viewMusic();
   else html = viewHome();
+  if (window.MyFeatures?.beforeRender) MyFeatures.beforeRender();
   const v = $('#view'); v.style.animation = 'none'; v.offsetHeight; v.style.animation = ''; v.innerHTML = html;
   if (p[0] === 'settings') spStats();
   window.scrollTo(0, 0);
+  if (window.MyFeatures?.afterRender) MyFeatures.afterRender();
 }
 function applyPrefs() {
   document.documentElement.dataset.theme = LS.get('theme', 'dark');
@@ -259,6 +270,7 @@ window.addEventListener('hashchange', render);
 (async () => {
   applyPrefs();
   try { await load(); await spCallback(); } catch (e) { $('#view').innerHTML = `<div class="empty">โหลดข้อมูลไม่ได้: ${esc(e.message)}</div>`; return; }
+  if (window.MyFeatures) { try { await Promise.all([MyFeatures.loadLocal(), MyFeatures.loadIg()]); } catch (e) { console.warn('local data', e); } }
   render();
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
